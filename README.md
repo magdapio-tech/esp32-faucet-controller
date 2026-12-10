@@ -6,7 +6,7 @@
   <img src="docs/web-app.png" alt="Phone control app" width="320">
 </p>
 
-> 🔒 Source code is private. **Available to prospective clients on request.** Message me on Upwork: _link_
+> 🔒 Source code is private. **Available to prospective clients on request.** Contact me through [Magdapio Technology Solutions on GitHub](https://github.com/magdapio-tech).
 
 ---
 
@@ -55,7 +55,7 @@ Sole developer: hardware selection, wiring, firmware, web UI and mechanical desi
 ## Need something like this?
 
 I build IoT devices, embedded web interfaces and automation for home, shop or factory equipment, from prototype to working device.
-**Hire me on Upwork:** _link_
+**Get in touch:** [github.com/magdapio-tech](https://github.com/magdapio-tech)
 
 ---
 
